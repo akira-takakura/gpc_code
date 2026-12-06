@@ -1,0 +1,4 @@
+
+# large checkpoints (>100MB, exceed GitHub limit)
+all_checkpoint/action_policy_checkpoint/checkpoint_epoch_300/ema_nets.pth
+all_checkpoint/action_policy_checkpoint/checkpoint_epoch_300/invariant.pth
